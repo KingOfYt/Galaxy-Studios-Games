@@ -1,0 +1,44 @@
+body {
+  background: #000; /* fundo preto */
+  color: #fff; /* texto branco */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #111; /* preto mais claro */
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  color: #ccc; /* cinza */
+}
+
+p {
+  margin: 20px 0;
+  color: #bbb; /* cinza mais suave */
+}
+
+img {
+  max-width: 300px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 16px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ccc;
+}
